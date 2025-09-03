@@ -1,0 +1,110 @@
+a:4:{s:5:"about";s:454:"<h1>About Aung Ko Myint</h1>
+<div class="profile">
+    <p>I am a full stack vibe coder passionate about creating seamless digital experiences.</p>
+    
+    <h2>My Approach</h2>
+    <ul>
+        <li>Clean, efficient code</li>
+        <li>User-focused design</li>
+        <li>Modern web technologies</li>
+    </ul>
+</div>
+
+<style>
+.profile {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.profile ul {
+    padding-left: 1.5rem;
+}
+</style>
+";s:7:"contact";s:408:"<h1>Contact Me</h1>
+<div class="contact-form">
+    <p>Feel free to reach out for collaborations or questions:</p>
+    
+    <div class="contact-method">
+        <h2>Email</h2>
+        <p><a href="mailto:contact@example.com">contact@example.com</a></p>
+    </div>
+</div>
+
+<style>
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.contact-method {
+    margin: 1.5rem 0;
+}
+</style>
+";s:4:"home";s:758:"<h1>Welcome to Yoeshin Framework</h1>
+
+<div class="framework-intro">
+    <p>Yoeshin is a lightweight PHP framework designed for rapid web development with minimal setup.</p>
+    
+    <h2>Key Features:</h2>
+    <ul>
+        <li>Simple file-based routing system</li>
+        <li>Automatic page scanning from /sheets directory</li>
+        <li>Responsive, mobile-friendly navigation</li>
+        <li>Easy content management through PHP files</li>
+    </ul>
+</div>
+
+<style>
+.framework-intro {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.framework-intro ul {
+    padding-left: 1.5rem;
+}
+</style>
+
+<p>Explore my work and get to know me better through this website.</p>
+<p>Use the navigation above to browse projects or learn more about me.</p>
+";s:7:"project";s:1040:"<h1>Our Projects</h1>
+
+<div class="projects">
+    <div class="project">
+        <h2>E-Commerce Website</h2>
+        <p>Built with PHP and MySQL, featuring product catalog, cart, and checkout system.</p>
+        <span class="tech">PHP, MySQL, JavaScript</span>
+    </div>
+
+    <div class="project">
+        <h2>Mobile Banking App</h2>
+        <p>Secure banking application with biometric authentication and transaction history.</p>
+        <span class="tech">React Native, Node.js, MongoDB</span>
+    </div>
+
+    <div class="project">
+        <h2>Inventory Management</h2>
+        <p>Cloud-based system for tracking stock levels, orders, and deliveries.</p>
+        <span class="tech">Laravel, Vue.js, AWS</span>
+    </div>
+</div>
+
+<style>
+.projects {
+    display: grid;
+    gap: 2rem;
+}
+.project {
+    background: #f5f5f5;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+.tech {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.25rem 0.5rem;
+    background: #e0e0e0;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+</style>";}

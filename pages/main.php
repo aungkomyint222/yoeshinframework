@@ -1,25 +1,27 @@
 <?php
 
-$pages = [
-    "Home" => "<h1>
-    Welcome Home</h1>
-    <p>This is the home page content
-    </p>",
-    
-    "Who am i " => "<h1>
-    Welcome Home</h1>
-    <p>This is the home page content
-    </p>",
+$cacheFile = __DIR__ . '/pages.cache';
+$cacheTime = 3600; // 1 hour
 
-    "About" => "
-    <h1>About Us</h1>
-    <p>Learn about our company</p>",
-
-    "Contact" => "<h1>
-    Contact</h1><p>Get in touch with us</p>",
-
-    
-];
+// Use cache if valid
+if (file_exists($cacheFile) && time() - filemtime($cacheFile) < $cacheTime) {
+    $pages = unserialize(file_get_contents($cacheFile));
+} else {
+    // Rebuild pages array
+    $pages = [];
+    $sheetsDir = __DIR__ . '/sheets/';
+    if (is_dir($sheetsDir)) {
+        foreach (scandir($sheetsDir) as $file) {
+            if ($file !== '.' && $file !== '..' && pathinfo($file, PATHINFO_EXTENSION) === 'php') {
+                $pageName = pathinfo($file, PATHINFO_FILENAME);
+                $content = file_get_contents($sheetsDir . $file);
+                $pages[$pageName] = $content;
+            }
+        }
+        // Save to cache
+        file_put_contents($cacheFile, serialize($pages));
+    }
+}
 
 // Main page content
 ?>
